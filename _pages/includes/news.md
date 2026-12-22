@@ -1,4 +1,5 @@
 # 🔥 News
+- *2026.12*: 🎉 3 collaborative papers are accepted by <b>ICLR 2027</b>
 - *2026.12*: 🎉 One paper on active 3D reconstruction of UAV is accepted by <b>AAAI 2027</b>
 - *2026.12*: 🎉 A collaborative paper on remote sensing visual grounding is accepted by <b>IEEE TGRS</b>
 - *2026.11*: 🎉 We proudly release the [RSLiveBench-UAV](https://rslivebench.space) project
