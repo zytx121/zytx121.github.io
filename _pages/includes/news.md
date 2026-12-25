@@ -1,4 +1,5 @@
 # 🔥 News
+- *2026.12*: 🎉 We proudly release the [Awesome-Drone-Satellite-Use-Agent](https://github.com/zytx121/Awesome-Drone-Satellite-Use-Agent)​ project
 - *2026.12*: 🎉 Two collaborative papers are accepted by <b>ICLR 2027</b>
 - *2026.12*: 🎉 One paper on active 3D reconstruction of UAV is accepted by <b>AAAI 2027</b>
 - *2026.12*: 🎉 A collaborative paper on remote sensing visual grounding is accepted by <b>IEEE TGRS</b>
